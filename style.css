@@ -116,6 +116,14 @@ code{background:#F1E9D6;padding:1px 6px;border-radius:5px;font-size:.92em;font-f
 .dl .dlinfo .d{font-size:.86rem;color:#6E6A66;}
 .dl .ext{font-size:.72rem;font-weight:700;color:#9A8F76;font-family:'Nunito';text-transform:uppercase;}
 
+/* suggested-paths table (plan your visits) */
+.tablewrap{overflow-x:auto;margin:6px 0 12px;}
+table.paths{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid #ECE2CC;border-radius:12px;overflow:hidden;font-size:.93rem;}
+table.paths th{font-family:'Nunito';font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:#9A8F76;font-weight:700;text-align:left;padding:10px 16px;border-bottom:1px solid #F0E8D6;}
+table.paths td{padding:10px 16px;border-bottom:1px solid #F0E8D6;vertical-align:top;color:#3D3A3C;line-height:1.45;}
+table.paths tr:last-child td{border-bottom:none;}
+table.paths td:first-child{white-space:nowrap;font-family:'Nunito';color:#211F22;}
+
 /* callout / note */
 .note{background:#FFF7E0;border:1px solid #F6E2A8;border-radius:12px;padding:14px 17px;margin:1.2em 0;font-size:.96rem;}
 .note.mint{background:#E9F7F1;border-color:#BEE7D6;}
