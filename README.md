@@ -6,13 +6,13 @@ Free, hands-on bioengineering lessons for kids, built by **UChicago Genehackers*
 
 ## What this is
 
-Nine hands-on lessons that take kids from "what is DNA?" all the way to thinking about how they might design their own engineered organism. They're written for grades 3-6 and for people who aren't necessarily teachers, though teachers may still absolutely use the materials. The facilitator scripts tell you what to say and do, but are not meant to be read off of during lessons. Each lesson comes with a materials list and rough cost (most run on cheap, portable supplies), printable worksheets, and a slide deck.
+Eleven hands-on lessons that take kids from "what is DNA?" all the way to thinking about how they might design their own engineered organism. They're written for grades 3-6 and for people who aren't necessarily teachers, though teachers may still absolutely use the materials. The facilitator scripts tell you what to say and do, but are not meant to be read off of during lessons. Each lesson comes with a materials list and rough cost (most run on cheap, portable supplies), printable worksheets, and a slide deck. The lessons build on each other across several visits, but any set still fits together, and the site suggests which lessons to run by grade and number of visits.
 
 We built all of it for classroom visits around Chicago, and put it together here so other teams and clubs can run it too.
 
 ## Just want the lessons?
 
-You don't need any of the code. Head to the **[download page](https://genehackers-education.github.io/download.html)** and grab the whole toolkit, or just the pieces you want — slides, worksheets, the facilitator guide, and the cost sheet are all there.
+You don't need any of the code. Head to the **[download page](https://genehackers-education.github.io/download.html)** and grab the whole toolkit, or just the pieces you want — slides, worksheets, the facilitator guide, one-lesson packets, and the cost sheet are all there. Starting your own program? See the **[start-your-own-program checklist](https://genehackers-education.github.io/start-your-own-program.html)**.
 
 ## Use it however you want
 
@@ -45,7 +45,7 @@ To change wording, edit the `.html` files. To swap a download, drop a new file i
 
 ## Found it useful, or want to run an event with us?
 
-We'd love to know where these lessons end up. **[Tell us here]([https://genehackers-education.github.io/about.html](https://forms.gle/bUFeKZsFfWhidJTp8))**, or reach out if you want to team up.
+We'd love to know where these lessons end up. **[Tell us here](https://forms.gle/bUFeKZsFfWhidJTp8)**, or reach out if you want to team up.
 
 ---
 
